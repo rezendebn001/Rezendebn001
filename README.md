@@ -1,4 +1,4 @@
-![Banner](./A_digital_illustration_features_technology-themed_.png)
+
 
 ## Emanuel Rezende👨🏻‍💻
 Opa!Eu sou o Emanuel Rezende,tenho 18 anos.
