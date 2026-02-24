@@ -2,7 +2,7 @@
 
 ## Emanuel Rezende👨🏻‍💻
 Opa!Eu sou o Emanuel Rezende,tenho 18 anos.
-Desde 2023 estou cursando na FUNEC técnico em informática.
+Em 2025 me formei como técnico em informática na FUNEC.Hoje sou estudante de engenharia de computação na PUC MINAS.
 Desde quando entrei para o curso,tive muito interesse por desenvolvimento,com linguagens como C++,python e php.
 Tive experiências em Html e css,unificando com PHP.
 Minha real área de interesse é a de redes de computadores,arquitetura e hardware.
