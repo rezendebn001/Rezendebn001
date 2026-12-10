@@ -17,33 +17,46 @@
 
 ---
 
-## 🖥️ `$ whoami`
+## 🧑‍💻 Sobre mim
 
-```bash
-emanuel@puc-minas:~$ cat sobre_mim.txt
-```
+<table>
+<tr>
+<td width="55%" valign="top">
 
-```yaml
-nome:        Emanuel Rezende
-formacao:
-  - Técnico em Informática  @ FUNEC (2025) ✅
-  - Engenharia de Computação @ PUC Minas   🚧 em andamento
-foco:        [Redes de Computadores, Arquitetura, Hardware]
-dev:         [C++, Python, PHP, HTML/CSS, JavaScript, Java]
-ja_mexi_com: [Active Directory, Trafip]
-objetivo:    "Entrar no mercado na área de infraestrutura e redes"
-sofrimento:  "Torcedor do Cruzeiro 🦊💙"
-```
+Opa! 👋 Eu sou o **Emanuel**, tenho 18 anos e moro em **Contagem - MG**.
+
+🎓 Me formei **Técnico em Informática na FUNEC** em 2025 e hoje curso **Engenharia de Computação na PUC Minas**.
+
+🌐 Meu negócio de verdade é **redes de computadores, arquitetura e hardware**. Já coloquei a mão em **Active Directory** e **Trafip**, e é nessa área que quero construir carreira.
+
+💻 No caminho, aprendi a programar em várias frentes: **C/C++, Python, PHP, Java e JavaScript**, do back-end ao front.
+
+🔥 **Agora:** estou no gás total no **StockIA**, sistema de gestão de estoque com IA do trabalho interdisciplinar da PUC (dezenas de commits só em dezembro!).
+
+🏆 **No currículo:** iniciação científica júnior com o **Jardim Inteligente** (C + Arduino), um e-commerce de peças de hardware (**Hard-Market**), sistema de armazenagem em Python e a minha **primeira API**.
+
+🤝 Gosto de compartilhar: já subi código para **ajudar os colegas** a montar o formulário DAS de uma avaliação.
+
+💙 E nas horas vagas... passo raiva com o **Cruzeiro**. 🦊
+
+</td>
+<td width="45%" align="center" valign="middle">
+<img src="./assets/network.svg" width="100%" alt="Rede animada" />
+</td>
+</tr>
+</table>
 
 <details>
-<summary><b>📜 Clique para ler minha história</b></summary>
+<summary><b>📍 Minha jornada até aqui (clique para abrir)</b></summary>
 <br>
 
-Opa! Eu sou o Emanuel Rezende, tenho 18 anos. Em 2025 me formei como técnico em informática na **FUNEC** e hoje sou estudante de **Engenharia de Computação na PUC Minas**.
-
-Desde que entrei para o curso tive muito interesse por desenvolvimento, com linguagens como **C++, Python e PHP**, e experiências com **HTML e CSS** integrados ao PHP.
-
-Minha real área de interesse é **redes de computadores, arquitetura e hardware**. Tive interações iniciais com **Active Directory** e **Trafip**, e pretendo seguir carreira nessa área.
+| Quando | O quê |
+|:---:|---|
+| 2024 | 🌱 Iniciação científica júnior: **Jardim Inteligente** com C e Arduino |
+| 2025 | 🎓 Formado **Técnico em Informática** na FUNEC · 🧩 primeiros projetos em PHP, HTML/CSS e a **primeira API** |
+| 2026/1 | 🚀 Início em **Engenharia de Computação** na PUC Minas · ☕ projetos em Java · 🛒 **Hard-Market** |
+| 2026/2 | 🏬 **SAS-Armazenagem** em Python · 📦 **StockIA**, gestão de estoque com IA, no trabalho interdisciplinar |
+| Próximo | 🌐 Mercado de **infraestrutura e redes** |
 
 </details>
 
