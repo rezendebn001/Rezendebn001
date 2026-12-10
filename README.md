@@ -72,15 +72,38 @@ Minha real área de interesse é **redes de computadores, arquitetura e hardware
 
 ## 🚀 Projetos em destaque
 
-<p align="center">
-  <a href="https://github.com/rezendebn001/StockIA"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rezendebn001&repo=StockIA&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/rezendebn001/Hard-Market"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rezendebn001&repo=Hard-Market&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/rezendebn001/Projeto-Jardim-Inteligente-2024"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rezendebn001&repo=Projeto-Jardim-Inteligente-2024&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/rezendebn001/SAS-ARMAZENAGEM"><img src="https://github-readme-stats.vercel.app/api/pin/?username=rezendebn001&repo=SAS-ARMAZENAGEM&theme=tokyonight&hide_border=true" /></a>
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>📦 <a href="https://github.com/rezendebn001/StockIA">StockIA</a></h3>
+<p>Gestão de estoque com IA — trabalho interdisciplinar da PUC Minas.</p>
+<img src="https://img.shields.io/github/languages/top/rezendebn001/StockIA?style=flat-square&color=00d4ff&labelColor=0f0c29" />
+<img src="https://img.shields.io/github/last-commit/rezendebn001/StockIA?style=flat-square&label=%C3%BAltimo%20commit&color=302b63&labelColor=0f0c29" />
+</td>
+<td width="50%" valign="top">
+<h3>🛒 <a href="https://github.com/rezendebn001/Hard-Market">Hard-Market</a></h3>
+<p>E-commerce pensado para gerar economia na compra de peças de hardware.</p>
+<img src="https://img.shields.io/github/languages/top/rezendebn001/Hard-Market?style=flat-square&color=00d4ff&labelColor=0f0c29" />
+<img src="https://img.shields.io/github/last-commit/rezendebn001/Hard-Market?style=flat-square&label=%C3%BAltimo%20commit&color=302b63&labelColor=0f0c29" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🌱 <a href="https://github.com/rezendebn001/Projeto-Jardim-Inteligente-2024">Jardim Inteligente</a></h3>
+<p>Meu projeto de iniciação científica júnior.</p>
+<img src="https://img.shields.io/github/languages/top/rezendebn001/Projeto-Jardim-Inteligente-2024?style=flat-square&color=00d4ff&labelColor=0f0c29" />
+<img src="https://img.shields.io/github/last-commit/rezendebn001/Projeto-Jardim-Inteligente-2024?style=flat-square&label=%C3%BAltimo%20commit&color=302b63&labelColor=0f0c29" />
+</td>
+<td width="50%" valign="top">
+<h3>🏬 <a href="https://github.com/rezendebn001/SAS-ARMAZENAGEM">SAS-Armazenagem</a></h3>
+<p>Sistema de armazenagem em Python.</p>
+<img src="https://img.shields.io/github/languages/top/rezendebn001/SAS-ARMAZENAGEM?style=flat-square&color=00d4ff&labelColor=0f0c29" />
+<img src="https://img.shields.io/github/last-commit/rezendebn001/SAS-ARMAZENAGEM?style=flat-square&label=%C3%BAltimo%20commit&color=302b63&labelColor=0f0c29" />
+</td>
+</tr>
+</table>
 
-| Projeto | O que é | Stack |
-|---|---|---|
+---|---|---|
 | 📦 **StockIA** | Gestão de estoque com IA (trabalho interdisciplinar PUC Minas) | JavaScript |
 | 🛒 **Hard-Market** | E-commerce para economizar em peças de hardware | Web |
 | 🌱 **Jardim Inteligente** | Projeto de iniciação científica júnior | C / Arduino |
@@ -91,16 +114,13 @@ Minha real área de interesse é **redes de computadores, arquitetura e hardware
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rezendebn001&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&locale=pt-br" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezendebn001&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&locale=pt-br" />
+  <img src="https://img.shields.io/badge/Reposit%C3%B3rios%20p%C3%BAblicos-12-00d4ff?style=for-the-badge&logo=github&labelColor=0f0c29" />
+  <img src="https://img.shields.io/github/stars/rezendebn001?affiliations=OWNER&label=Estrelas&style=for-the-badge&color=302b63&labelColor=0f0c29" />
+  <img src="https://img.shields.io/github/last-commit/rezendebn001/StockIA?label=Codando%20agora&style=for-the-badge&color=00d4ff&labelColor=0f0c29" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=rezendebn001&theme=tokyonight&hide_border=true&locale=pt_BR" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rezendebn001&theme=tokyo-night&hide_border=true&area=true&custom_title=Atividade%20de%20contribui%C3%A7%C3%B5es" />
 </p>
 
 ---
