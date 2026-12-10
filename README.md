@@ -83,7 +83,6 @@ Minha real área de interesse é **redes de computadores, arquitetura e hardware
 <td width="50%" valign="top">
 <h3>🛒 <a href="https://github.com/rezendebn001/Hard-Market">Hard-Market</a></h3>
 <p>E-commerce pensado para gerar economia na compra de peças de hardware.</p>
-<img src="https://img.shields.io/github/languages/top/rezendebn001/Hard-Market?style=flat-square&color=00d4ff&labelColor=0f0c29" />
 <img src="https://img.shields.io/github/last-commit/rezendebn001/Hard-Market?style=flat-square&label=%C3%BAltimo%20commit&color=302b63&labelColor=0f0c29" />
 </td>
 </tr>
@@ -102,12 +101,6 @@ Minha real área de interesse é **redes de computadores, arquitetura e hardware
 </td>
 </tr>
 </table>
-
----|---|---|
-| 📦 **StockIA** | Gestão de estoque com IA (trabalho interdisciplinar PUC Minas) | JavaScript |
-| 🛒 **Hard-Market** | E-commerce para economizar em peças de hardware | Web |
-| 🌱 **Jardim Inteligente** | Projeto de iniciação científica júnior | C / Arduino |
-| 🏬 **SAS-Armazenagem** | Sistema de armazenagem | Python |
 
 ---
 
